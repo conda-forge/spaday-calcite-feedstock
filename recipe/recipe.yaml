@@ -1,5 +1,5 @@
 context:
-  version: "0.3.0"
+  version: "0.3.1"
 
 package:
   name: spaday-calcite
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/spaday-calcite/spaday_calcite-${{ version }}.tar.gz
-  sha256: 50dd3d66f981488508dcb7e074d0cf8dc0431819f6d0321a7d1f3860176d1fef
+  sha256: f91249d20a9928472b17be9a203ee9b987e2896d7dababc33e902dfe5fdb4d8f
 
 build:
   number: 0
